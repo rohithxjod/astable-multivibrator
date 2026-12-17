@@ -77,6 +77,9 @@ $$D_L = \frac{R_B}{R_A+2R_B}\times100$$
 
 
 
+<img width="1600" height="1045" alt="WhatsApp Image 2026-12-17 at 11 09 41 PM" src="https://github.com/user-attachments/assets/3f5803e2-9e85-4937-be0c-63009640b39d" />
+
+
 
 ## DESIGN:
 
@@ -165,14 +168,18 @@ $$R_A=7.2k\Omega$$
 
 | Waveform | Amplitude (V) | TH (ms) | TL (ms) | Time Period (ms) | Frequency (Hz) |
 |---|---|---|---|---|---|
-| Output Waveform | | | | | |
-| Capacitor Waveform | | | | | |
+| Output Waveform | 4.48V|460ms | 140ms| 600ms| 1.68kHz|
+| Capacitor Waveform | 1.12V| 460ms| 1400ms|600ms | 1.68kHz|
 
 ---
 ## PRACTICAL GRAPH :
+<img width="1120" height="1600" alt="WhatsApp Image 2026-12-17 at 11 10 14 PM" src="https://github.com/user-attachments/assets/e8c6dcaf-90b1-489f-b0df-4a270f2f494a" />
 
----
+
 ### SIMULATION OUTPUT AND GRAPH USING LT SPICE
+<img width="1600" height="845" alt="image" src="https://github.com/user-attachments/assets/a40c079c-5ad7-4f34-b5f9-a2f20f62f889" />
+
+
 ## RESULT:
 Thus the Astable  multivibrator is designed using 555 Timer.
 
